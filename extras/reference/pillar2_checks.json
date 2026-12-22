@@ -1,0 +1,39 @@
+{
+  "f4_unitary": {
+    "max_heisenberg_err": 0.0,
+    "responses": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "hadamard_parseval_3copy": {
+    "m=2_n=4": {
+      "max_op_norm_exhaustive": 1.0,
+      "num_perfect_switches": 2,
+      "source_responses": [
+        1.0,
+        1.0
+      ]
+    },
+    "m=4_n=8": {
+      "max_op_norm_exhaustive": 1.0,
+      "num_perfect_switches": 4,
+      "source_responses": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "k2_exhaustive_b0_n4": {
+    "n": 4,
+    "max_R_all_n_k2": 1.0
+  },
+  "k2_exhaustive_b0_n5": {
+    "n": 5,
+    "max_R_all_n_k2": 1.0
+  }
+}

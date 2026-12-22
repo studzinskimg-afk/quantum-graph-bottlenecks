@@ -1,0 +1,77 @@
+{
+  "gate": {
+    "input_purity": 1,
+    "output_purity": "1/2",
+    "both_Z_probabilities": "1/2",
+    "pi_over_6_min_response_and_D": "1/2",
+    "reverse_X_identity": true
+  },
+  "nonprojective_not_majority": {
+    "D": "1/2",
+    "two_responses": "3/4",
+    "spectrum": [
+      1.0,
+      -0.5,
+      -0.5,
+      0.0
+    ]
+  },
+  "dephasing": {
+    "D": "1/sqrt(2)",
+    "loss": 0
+  },
+  "sixth_given_five_perfect_upper_bound": "3/5",
+  "effect": {
+    "commutator_norm": 1,
+    "identical_copies_probability": "1/2"
+  },
+  "pauli": {
+    "trace_and_Bell_mass_with_identity": 1,
+    "without_identity": 0,
+    "decoder_to_test_fresh_copies": 3,
+    "balanced_success_lower": "17/24"
+  },
+  "spectator": {
+    "edge_jk": "1/128",
+    "null": "1/1024",
+    "centred": 0
+  },
+  "growing_blocks": {
+    "5": {
+      "lambda_over_s_16_to_s": 1.2174416692660333
+    },
+    "8": {
+      "lambda_over_s_16_to_s": 1.1260471962178205
+    },
+    "12": {
+      "lambda_over_s_16_to_s": 1.083374286701081
+    },
+    "16": {
+      "lambda_over_s_16_to_s": 1.0625019083527167
+    }
+  },
+  "known_edge": {
+    "k": 1384118667811480,
+    "pairs": 15225305345926280,
+    "scaled": 5.114629651465841e-06,
+    "record_lower": 1.4e-05
+  },
+  "smallest_block_coefficients": {
+    "detection": 1.4250696630633107e-05,
+    "location": 1.0524401463471704e-06
+  },
+  "known_Bell_pairs": {
+    "local": 0.995893298464695,
+    "edge": 0.6459121846843855
+  },
+  "thresholds": {
+    "single_copy_bound": 0.11238415572672844,
+    "individual_signs": 0.11643378740544263,
+    "witness": 0.21931074796130945,
+    "limiting_dominance": 0.42264973081037416
+  },
+  "singlet": {
+    "contrast": "-1/16",
+    "minimum_partial_transpose_eigenvalue": "-1/8"
+  }
+}

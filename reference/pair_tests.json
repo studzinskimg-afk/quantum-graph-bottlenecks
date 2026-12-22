@@ -1,0 +1,372 @@
+{
+  "theorem3": {
+    "five_cycle": {
+      "norm_inf1_C5": 8.0,
+      "max_abs_B_xy": 1.0,
+      "responses": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "strictly_sub1_diag_count": 12,
+      "matches_claim_12": true
+    },
+    "six_site_converse": {
+      "E_r": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.5,
+        "4": 1.5,
+        "5": 1.875,
+        "6": 1.875,
+        "7": 2.1875
+      },
+      "num_3_cuts": 20,
+      "internal_directed_multiplicity": 6,
+      "external_multiplicity": 10,
+      "lp_bound_avg_R6": 0.9333333333333333,
+      "matches_14_over_15": true
+    },
+    "six_site_conference_lower_bound": {
+      "C6_sq_equals_5I": true,
+      "norm_inf1_C6": 12.0,
+      "responses": [
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "min_response": 0.8333333333333334,
+      "equals_5_over_6": true
+    },
+    "four_switch_circuit": {
+      "max_eq_four_err": 0.0,
+      "is_balanced": true,
+      "repeated_string_responses": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "all_four_perfect": true
+    },
+    "cubic_boolean_10": {
+      "is_boolean_on_repeated": true,
+      "responses_on_10_sites": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "num_perfect_switches": 10
+    }
+  },
+  "lemma1_and_appendixE": {
+    "lemma1_parity_dilation": {
+      "J3_hermitian_err": 0.0,
+      "J3_involution_err": 8.317084452296279e-16,
+      "J3_trace": 0.0,
+      "J3_anticommute_P3_err": 0.0,
+      "S3_of_J3_norm": 5.233641528945917e-17,
+      "J4_anticommute_P4_err": 0.0,
+      "S4_of_J4_norm": 8.275113844157577e-17,
+      "max_explicit_V_err": 1.2849909343363065e-15
+    },
+    "three_fold_forrelation_n4": {
+      "max_abs_B": 1.0,
+      "max_copy_flip_odd_err": 0.0,
+      "switches_x0_x1": [
+        1.0,
+        1.0
+      ]
+    },
+    "appendixE_twelve_sites": {
+      "skew_symmetric": true,
+      "CCt_equals_11I": true,
+      "all_row_products_plus_one": true,
+      "pair_l1_sums": [
+        12
+      ],
+      "pair_l1_diffs": [
+        12
+      ],
+      "all_12_switches_360": true,
+      "sum_X_zero_all_4096": true,
+      "sum_X2_132_all_4096": true,
+      "constant_mod4_all_4096": true,
+      "num_distinct_X_multisets": 8,
+      "has_forbidden_minus2_minus2_1": false,
+      "max_pair_abs_Cx_sum": 12,
+      "four_minima_at_minus11": [
+        116,
+        116,
+        100,
+        236
+      ],
+      "matches_116_116_100_236": true,
+      "EXACT_max_abs_N_over_ALL_68_7B_triples": 360,
+      "contraction_exact_360": true
+    }
+  },
+  "theorem4_and_section6": {
+    "thresholds": {
+      "p_w": 0.219311,
+      "p_c": 0.112384,
+      "p_bell_witness": 0.240164,
+      "p_c_weighted_qubit_swap": 0.116434
+    },
+    "moments_check": {
+      "var_C2m_at_p0_m5": 0.0,
+      "p_w_checks": {
+        "m=5": {
+          "mu2m_minus_mum": -0.004543272438529131,
+          "formula_diff": -0.0045432724385291515,
+          "diff_err": 2.0816681711721685e-17,
+          "sd_m_times_L2": 0.283595881410859,
+          "sd_2m_times_L2": 0.04358459804585935
+        },
+        "m=10": {
+          "mu2m_minus_mum": -2.9563875614283582e-05,
+          "formula_diff": -2.9563875614284883e-05,
+          "diff_err": 1.3010426069826053e-18,
+          "sd_m_times_L2": 0.05834957984205469,
+          "sd_2m_times_L2": 0.002014415342799589
+        },
+        "m=20": {
+          "mu2m_minus_mum": -9.304130799103175e-10,
+          "formula_diff": -9.304130799128594e-10,
+          "diff_err": 2.541926022375454e-21,
+          "sd_m_times_L2": 0.002408515141205515,
+          "sd_2m_times_L2": 3.875643761027178e-06
+        }
+      },
+      "mc_m2_p025": {
+        "eta_2m_exact": 0.18811310038847082,
+        "eta_2m_mc": 0.18797409045332764,
+        "var_2m_exact": 0.00012815375181035506,
+        "var_2m_mc": 0.00012516553122708806,
+        "rel_var_2m_exact": 0.003621539633598105,
+        "rel_var_2m_bound": 0.29166666666666663,
+        "eta_m_exact": 0.09150965073529412,
+        "eta_m_mc": 0.09139846482991232,
+        "var_m_exact": 0.0008772831105551983,
+        "var_m_mc": 0.0008812745639882926,
+        "rel_var_m_exact": 0.10476252874837676,
+        "rel_var_m_bound": 0.4583333333333333
+      }
+    },
+    "four_prep_bell_example": {
+      "local_Z_success": 0.99589,
+      "edge_swap_success": 0.64591,
+      "matches_paper": true
+    },
+    "cluster_8site_table": {
+      "0.0": {
+        "m=2": -0.0,
+        "m=4": 0.75
+      },
+      "0.5": {
+        "m=2": -0.02658,
+        "m=4": 0.73248
+      },
+      "1.0": {
+        "m=2": -0.04726,
+        "m=4": 0.53834
+      },
+      "1.5": {
+        "m=2": -0.02499,
+        "m=4": 0.28423
+      },
+      "2.0": {
+        "m=2": -0.01059,
+        "m=4": 0.15413
+      }
+    }
+  },
+  "open_problem_and_weighted_swaps": {
+    "P3_walsh_obstruction": {
+      "omega_02_matches_null_on_P3": true,
+      "omega_02_differs_on_nonedge_02": 3.9062500000000035e-05,
+      "omega_012_matches_null_on_P3": true,
+      "omega_012_differs_on_triple_012": 1.220703125000001e-06
+    },
+    "hypercontractivity_and_polytopes": {
+      "L32_discriminant_at_r2_3_01": -0.14548352492668276,
+      "L32_V_sum_bound_sharp": 81.0854,
+      "L2_discriminant_at_r2_4": -21.999999999999996,
+      "L2_V_sum_bound_universal": 255,
+      "graph_polytopes_L32": {
+        "K2": {
+          "v_sq": 2.12903,
+          "e_sq": 1.13319,
+          "tot_sq": 3.26223,
+          "agg_ratio": 3.26223,
+          "N": 2,
+          "num_edges": 1,
+          "Delta": 1
+        },
+        "P3": {
+          "v_sq": 2.12903,
+          "e_sq": 1.13319,
+          "tot_sq": 3.26223,
+          "agg_ratio": 2.72997,
+          "N": 3,
+          "num_edges": 2,
+          "Delta": 2
+        },
+        "K3": {
+          "v_sq": 2.12903,
+          "e_sq": 3.0,
+          "tot_sq": 3.26223,
+          "agg_ratio": 3.26223,
+          "N": 3,
+          "num_edges": 3,
+          "Delta": 2
+        },
+        "M2": {
+          "v_sq": 2.12903,
+          "e_sq": 1.13319,
+          "tot_sq": 3.26223,
+          "agg_ratio": 3.26223,
+          "N": 4,
+          "num_edges": 2,
+          "Delta": 1
+        },
+        "K1_3": {
+          "v_sq": 2.12903,
+          "e_sq": 1.13319,
+          "tot_sq": 3.26223,
+          "agg_ratio": 2.55255,
+          "N": 4,
+          "num_edges": 3,
+          "Delta": 3
+        },
+        "K4": {
+          "v_sq": 2.12903,
+          "e_sq": 3.0,
+          "tot_sq": 3.26223,
+          "agg_ratio": 3.26223,
+          "N": 4,
+          "num_edges": 6,
+          "Delta": 3
+        },
+        "K1_4": {
+          "v_sq": 2.12903,
+          "e_sq": 1.13319,
+          "tot_sq": 3.26223,
+          "agg_ratio": 2.46384,
+          "N": 5,
+          "num_edges": 4,
+          "Delta": 4
+        },
+        "M3": {
+          "v_sq": 2.12903,
+          "e_sq": 1.13319,
+          "tot_sq": 3.26223,
+          "agg_ratio": 3.26223,
+          "N": 6,
+          "num_edges": 3,
+          "Delta": 1
+        },
+        "K6": {
+          "v_sq": 2.12903,
+          "e_sq": 3.0,
+          "tot_sq": 3.26223,
+          "agg_ratio": 3.26223,
+          "N": 6,
+          "num_edges": 15,
+          "Delta": 5
+        }
+      }
+    },
+    "knockout_tournament": {
+      "ceiling_bound_verified_up_to_E200": true,
+      "max_sum_mr_r_over_E_minus_1": 1.9922,
+      "simulations_m5_p010": {
+        "P3": {
+          "num_edges": 2,
+          "K_tour": 1332,
+          "n_fin": 711,
+          "K_tot": 2043,
+          "K_tot_over_E_eta2m_m2": 47.1052,
+          "null_acc": 0.9875,
+          "alt_location_acc_worst_Gstate": 0.985,
+          "balanced_location_acc": 0.98625
+        },
+        "M8": {
+          "num_edges": 8,
+          "K_tour": 10556,
+          "n_fin": 711,
+          "K_tot": 11267,
+          "K_tot_over_E_eta2m_m2": 64.9455,
+          "null_acc": 0.9875,
+          "alt_location_acc_worst_Gstate": 0.98,
+          "balanced_location_acc": 0.98375
+        },
+        "K1_8": {
+          "num_edges": 8,
+          "K_tour": 10556,
+          "n_fin": 711,
+          "K_tot": 11267,
+          "K_tot_over_E_eta2m_m2": 64.9455,
+          "null_acc": 0.99,
+          "alt_location_acc_worst_Gstate": 0.9875,
+          "balanced_location_acc": 0.98875
+        },
+        "K6": {
+          "num_edges": 15,
+          "K_tour": 22034,
+          "n_fin": 711,
+          "K_tot": 22745,
+          "K_tot_over_E_eta2m_m2": 69.9239,
+          "null_acc": 0.9875,
+          "alt_location_acc_worst_Gstate": 0.9875,
+          "balanced_location_acc": 0.9875
+        }
+      }
+    },
+    "weighted_qubit_swap_proposal": {
+      "m": 2,
+      "p": 0.2,
+      "v": 0.0963927634329857,
+      "null_mean_Y": 0.062499999999999986,
+      "null_mean_err": 1.3877787807814457e-17,
+      "null_second_moment_Y": 0.09639276343298567,
+      "null_sec_err": 2.7755575615628914e-17,
+      "planted_mean_Y": 0.1495461302898688,
+      "planted_mean_formula": 0.14954613028986888,
+      "planted_mean_err": 8.326672684688674e-17,
+      "planted_second_moment_Y": 0.11231628179404829,
+      "planted_sec_le_2v": true,
+      "max_abs_Y": 0.4521217600000001,
+      "sufficiency_counterexample": {
+        "C_u_equal": true,
+        "C_v_equal": true,
+        "C_uv_equal": true,
+        "E_Y_omega1": 0.07888400000000001,
+        "E_Y_omega2": 0.07298576000000001,
+        "E_Y_difference": 0.005898239999999999
+      },
+      "exponent_comparison_m_scaling": {
+        "p=0.10": {
+          "block_swap_base_16_over_h2": 1.3599775603702537,
+          "weighted_swap_base_4_over_1p3t2": 1.3475726847016811
+        },
+        "p=0.20": {
+          "block_swap_base_16_over_h2": 1.8765246762994936,
+          "weighted_swap_base_4_over_1p3t2": 1.7946877243359654
+        }
+      }
+    }
+  }
+}

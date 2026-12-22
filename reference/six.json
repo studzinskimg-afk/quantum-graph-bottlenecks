@@ -1,0 +1,82 @@
+{
+  "0": {
+    "signs": "----------",
+    "labelled_patterns": 64,
+    "atoms": 60,
+    "numerator": 4750570,
+    "denominator": 6000000,
+    "upper": "475057/600000"
+  },
+  "1": {
+    "signs": "---------+",
+    "labelled_patterns": 960,
+    "atoms": 58,
+    "numerator": 4950412,
+    "denominator": 6000001,
+    "upper": "4950412/6000001"
+  },
+  "2": {
+    "signs": "--------++",
+    "labelled_patterns": 3840,
+    "atoms": 58,
+    "numerator": 4976752,
+    "denominator": 6000000,
+    "upper": "311047/375000"
+  },
+  "3": {
+    "signs": "-------+++",
+    "labelled_patterns": 640,
+    "atoms": 39,
+    "numerator": 4927602,
+    "denominator": 6000001,
+    "upper": "4927602/6000001"
+  },
+  "4": {
+    "signs": "------++--",
+    "labelled_patterns": 2880,
+    "atoms": 51,
+    "numerator": 4923182,
+    "denominator": 5999999,
+    "upper": "4923182/5999999"
+  },
+  "5": {
+    "signs": "------++-+",
+    "labelled_patterns": 11520,
+    "atoms": 37,
+    "numerator": 4994154,
+    "denominator": 6000000,
+    "upper": "832359/1000000"
+  },
+  "6": {
+    "signs": "------++++",
+    "labelled_patterns": 5760,
+    "atoms": 51,
+    "numerator": 4982880,
+    "denominator": 6000000,
+    "upper": "10381/12500"
+  },
+  "7": {
+    "signs": "-----++++-",
+    "labelled_patterns": 960,
+    "atoms": 31,
+    "numerator": 4945870,
+    "denominator": 5999998,
+    "upper": "2472935/2999999"
+  },
+  "8": {
+    "signs": "---+-+-++-",
+    "labelled_patterns": 5760,
+    "atoms": 18,
+    "numerator": 4989500,
+    "denominator": 5999998,
+    "upper": "2494750/2999999"
+  },
+  "9": {
+    "signs": "--+++-++--",
+    "labelled_patterns": 384,
+    "atoms": 10,
+    "numerator": 5000000,
+    "denominator": 6000000,
+    "upper": "5/6"
+  }
+}

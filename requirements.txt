@@ -1,0 +1,4 @@
+# Tested with CPython 3.11. Install with python -m pip install -r requirements.txt
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
