@@ -159,7 +159,7 @@ def verify_theorem3() -> dict:
 
 
 # ---------------------------------------------------------------------------
-# 2. Lemma 1 (parity dilation without extra qubit) and Appendix E (12 sites).
+# 2. Lemma 1 (parity dilation without extra qubit) and Supplementary Note 6 (12 sites).
 # ---------------------------------------------------------------------------
 def verify_lemma1_and_appendixE() -> dict:
     out: dict = {}
@@ -286,7 +286,7 @@ def verify_lemma1_and_appendixE() -> dict:
         ],
     }
 
-    # (c) Appendix E: Order-12 Paley skew conference matrix C
+    # (c) Supplementary Note 6: Order-12 Paley skew conference matrix C
     # Index 0 = inf, indices 1..11 = residues 0..10 mod 11
     squares_11 = {(a * a) % 11 for a in range(1, 11)}
 
@@ -399,7 +399,7 @@ def verify_lemma1_and_appendixE() -> dict:
 
 
 # ---------------------------------------------------------------------------
-# 3. Theorem 4, Section 6, Appendix G numerical checks.
+# 3. Theorem 4, Supplementary Note 8 numerical checks.
 # ---------------------------------------------------------------------------
 def verify_theorem4_and_section6() -> dict:
     out: dict = {}
@@ -490,7 +490,7 @@ def verify_theorem4_and_section6() -> dict:
     eta_2m_ex, var_2m_ex, rel_2m_bd = exact_var_Cs(2, 4, p_mc)
     eta_m_ex, var_m_ex, rel_m_bd = exact_var_Cs(2, 2, p_mc)
 
-    # (c) Section 6.4 four-preparation Bell example (m=5, p=0.05)
+    # (c) Supplementary Note 8 four-preparation Bell example (m=5, p=0.05)
     p_ex = 0.05
     t_ex = (1.0 - p_ex) ** 2
     d_ex = 4**5
@@ -506,7 +506,7 @@ def verify_theorem4_and_section6() -> dict:
     b1_sw = binom.pmf(j2, 2, 0.5 * (1.0 + C_uv_bell))
     succ_swap = float(0.5 * np.sum(np.maximum(b0_sw, b1_sw)))
 
-    # (d) Section 6.4 8-site periodic transverse-field cluster Hamiltonian
+    # (d) Supplementary Note 8 8-site periodic transverse-field cluster Hamiltonian
     I2 = np.eye(2, dtype=float)
     X1 = np.array([[0.0, 1.0], [1.0, 0.0]])
     Z1 = np.array([[1.0, 0.0], [0.0, -1.0]])
@@ -580,7 +580,7 @@ def verify_theorem4_and_section6() -> dict:
 
 
 # ---------------------------------------------------------------------------
-# 4. Main Open Problem: Many-Edge Sufficient-Record Cost & Weighted Qubit Swaps.
+# 4. Sufficient records and weighted qubit swaps in Supplementary Notes 10, 11 and 13.
 # ---------------------------------------------------------------------------
 def verify_open_problem() -> dict:
     out: dict = {}
@@ -729,7 +729,7 @@ def verify_open_problem() -> dict:
             r += 1
         max_tour_factor = max(max_tour_factor, sum_mr_r / (E_cnt - 1))
 
-    # Simulate the actual knockout + confirmation protocol on P3, M8, K1_8, K6 at m=5, p=0.10 (h=3.43 > 2)
+    # Stress-test the tournament with synthetic means at m=5 and p=0.10.
     def simulate_knockout(
         name: str, edges: list[tuple[int, int]], m: int = 5, p: float = 0.10, n_trials: int = 400
     ) -> dict:
@@ -760,9 +760,9 @@ def verify_open_problem() -> dict:
         n_fin = math.ceil(128.0 / (9.0 * eta_2m**2) * math.log(1.0 / delta2))
         K_tot = K_tour + n_fin
 
-        # Run Monte Carlo using typical noisy purities (exact distribution of X_u, X_v, X_e approximated via
-        # worst-case typical values C_{e*} = 1/d + 0.75*eta_2m, incident C_{e'} = 1/d + 2*eta_m/L, non-incident = 1/d!)
-        # Note: testing at the WORST-CASE boundary of G_state is even harsher than average Haar states!
+        # These synthetic means do not arise from a pure plant at these parameters.
+        # The proposed planted purity 1/d + 0.75*eta_2m lies below (h/4)^(2m).
+        # See observations.json (brackets) for the check and cover.py for conditioned Haar states.
         rng = np.random.default_rng(777 + E_cnt)
         null_correct = 0
         alt_correct = 0
@@ -819,6 +819,7 @@ def verify_open_problem() -> dict:
             "K_tot": K_tot,
             "K_tot_over_E_eta2m_m2": round(K_tot * (eta_2m**2) / E_cnt, 4),
             "null_acc": null_correct / n_trials,
+            # Historical key for synthetic data. This is not a worst-case state.
             "alt_location_acc_worst_Gstate": alt_correct / n_trials,
             "balanced_location_acc": bal_acc,
         }
@@ -939,7 +940,7 @@ def main() -> None:
         results["lemma1_and_appendixE"]["lemma1_parity_dilation"]["S3_of_J3_norm"],
     )
     print(
-        "Appendix E EXACT max|N| over ALL 4096^3 = 68.7B triples:",
+        "Supplementary Note 6 EXACT max|N| over ALL 4096^3 = 68.7B triples:",
         results["lemma1_and_appendixE"]["appendixE_twelve_sites"][
             "EXACT_max_abs_N_over_ALL_68_7B_triples"
         ],
@@ -950,7 +951,7 @@ def main() -> None:
         "P3 Walsh obstruction:", results["open_problem_and_weighted_swaps"]["P3_walsh_obstruction"]
     )
     print(
-        "Knockout sims:",
+        "Synthetic tournament simulations:",
         {
             k: (v["K_tot_over_E_eta2m_m2"], v["balanced_location_acc"])
             for k, v in results["open_problem_and_weighted_swaps"]["knockout_tournament"][

@@ -429,7 +429,7 @@ def run_knockout_tournament(
     g: float,
     delta: float,
 ) -> Tuple[int, int]:
-    """Run Appendix I.5 knockout tournament using exact binomial swap counts.
+    """Run the knockout tournament from Supplementary Note 10 using binomial swap counts.
     Each swap sign s in {+1, -1} has Pr(s=+1) = (1 + mu)/2.
     Returns (winner, total_pairs_used).
     """

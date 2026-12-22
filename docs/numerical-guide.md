@@ -1,6 +1,6 @@
 # From the manuscript to the numbers
 
-Start with the [installation instructions](../README.md#run-locally). All commands below run from the project root. For a first example use the [two-qubit exercise](first-experiment.md). The article is *Sufficiency limits and interventions in quantum graph concept bottlenecks*. Equation and figure numbers refer to the December 2026 manuscript.
+Start with the [installation instructions](../README.md#run-locally). All commands below run from the project root. For a first example use the [two-qubit exercise](first-experiment.md). The article is *Sufficiency limits and interventions in quantum graph concept bottlenecks*. Equation and figure numbers refer to the revision of 22 December 2026, following the third review round.
 
 ## What is being tested?
 
@@ -50,7 +50,11 @@ Run `python reproduce.py graphs`. The graph verifier reruns `cover.py`, checks 5
 
 In `cover.json` the original `breakthrough1_` keys cover the graph problem and `breakthrough2_` keys cover final decisions. One example combines a six-leaf star and three disjoint edges with $m=5$ qubits per block and noise $p=0.35$. The optimal cover selects the hub and the three isolated edges. The simulation uses 40 accepted states with ten trials each. It uses seeds 20261217 and 987654321 for states and trials. Success frequencies illustrate this example only. The different graph in Figure 4b uses ten leaves and ten disjoint edges.
 
-In `pair_tests.json` the older group names `lemma1_and_appendixE` and `open_problem_and_weighted_swaps` identify the dilation and twelve-site checks, and graph and swap diagnostics respectively. The repeated linear programmes for graph witnesses give attained values. They cannot certify global maxima. The tournament examples with proxy means illustrate the algorithm. The conditioned-state experiments use actual sampled states.
+In `pair_tests.json` the older group names `lemma1_and_appendixE` and `open_problem_and_weighted_swaps` identify the dilation and twelve-site checks, and graph and swap diagnostics respectively. The repeated linear programmes for graph witnesses give attained values. They cannot certify global maxima.
+
+The tournament field `alt_location_acc_worst_Gstate` retains its historical name. It measures accuracy on **synthetic means**. At $m=5$ and $p=0.10$ the specified planted purity is about 0.1620, below the pure-state lower bound of 0.2150. It cannot represent a worst-case pure plant. See `brackets` in [observations.json](../reference/observations.json) for the comparison and [cover.py](../numerics/cover.py) for trials with sampled conditioned Haar states.
+
+The two bases in `weighted_qubit_swap_proposal.exponent_comparison_m_scaling` refer to $2m$ qubits. To compare with the exponents per block qubit in Figure 4a at the two listed noise rates, take twice the base-two logarithm of each stored base.
 
 For the known-edge example at $m=5$ and $p=4999/5000$, look for `flags.pair_cap` in `cover_audit.json`. It is the integer **15,225,305,345,926,280 pairs**. This is a calculated resource bound. The script does not allocate or prepare that many states.
 
